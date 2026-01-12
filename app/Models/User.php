@@ -1,5 +1,8 @@
 <?php
 
+// This file defines the User model, which represents the 'users' table in the database.
+// It's used to interact with user data.
+
 namespace App\Models;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
@@ -14,6 +17,7 @@ class User extends Authenticatable
 
     /**
      * The attributes that are mass assignable.
+     * These are the fields that can be filled in when creating a new user.
      *
      * @var list<string>
      */
@@ -25,6 +29,7 @@ class User extends Authenticatable
 
     /**
      * The attributes that should be hidden for serialization.
+     * These fields will not be included when the user object is converted to JSON.
      *
      * @var list<string>
      */
@@ -35,6 +40,7 @@ class User extends Authenticatable
 
     /**
      * Get the attributes that should be cast.
+     * This ensures that certain attributes are converted to specific data types.
      *
      * @return array<string, string>
      */
